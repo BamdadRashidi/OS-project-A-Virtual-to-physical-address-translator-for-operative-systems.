@@ -1,0 +1,7 @@
+*.pdf
+*.docx
+*.zip
+*.rar
+*.txt
+Trace files/
+__pycache__/
